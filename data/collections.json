@@ -1,0 +1,50 @@
+[
+  {
+    "id": "col-mandir",
+    "slug": "mandir",
+    "name": "Mandir",
+    "hindiName": "मंदिर",
+    "subtitle": "Sacred Temple Gold",
+    "tagline": "22K Antique Nakshi & Kempu Craftsmanship",
+    "description": "Inspired by Chola bronzes and South Indian sanctum architecture, our Mandir collection pairs sculpted Lakshmi motifs with hand-beaded Kemp rubies and timeless antique gold finishes.",
+    "image": "/images/prod-temple-necklace.jpg",
+    "filterQuery": "style=Temple",
+    "theme": "gold"
+  },
+  {
+    "id": "col-vivaah",
+    "slug": "vivaah",
+    "name": "Vivaah",
+    "hindiName": "विवाह",
+    "subtitle": "Royal Bridal Heritage",
+    "tagline": "Kundan, Uncut Polki & Heirloom Haars",
+    "description": "Heirloom bridal sets curated for every Indian phera — from Jaipur's meenakari polki chokers to Kolhapuri Saaj and Bengali Sabeki haras crafted to stay in your family for generations.",
+    "image": "/images/prod-kundan-choker.jpg",
+    "filterQuery": "occasion=Wedding",
+    "theme": "maroon"
+  },
+  {
+    "id": "col-roz",
+    "slug": "roz",
+    "name": "Roz",
+    "hindiName": "रोज़",
+    "subtitle": "Lightweight Daily Gold",
+    "tagline": "Effortless 18K & 22K Everyday Elegance",
+    "description": "Featherlight chains, sleek diamond-studded mangalsutras, and stackable bands engineered for workdays, travel, and effortless everyday grace.",
+    "image": "/images/prod-chains-pendants.jpg",
+    "filterQuery": "occasion=Daily%20Wear",
+    "theme": "ivory"
+  },
+  {
+    "id": "col-chandi",
+    "slug": "chandi",
+    "name": "Chandi",
+    "hindiName": "चाँदी",
+    "subtitle": "925 Silver Heritage",
+    "tagline": "Oxidised Artistry, Payals & Pure Pooja Silver",
+    "description": "Hallmarked 925 sterling silver celebrating Rajasthani oxidised craft, lyrical ghungroo anklets, and 999 pure silver pooja essentials for auspicious beginnings.",
+    "image": "/images/prod-silver-oxidised.jpg",
+    "filterQuery": "metal=Silver",
+    "theme": "silver"
+  }
+]

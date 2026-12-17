@@ -1,0 +1,50 @@
+[
+  {
+    "id": "rev-1",
+    "customerName": "Ananya Iyer",
+    "city": "Chennai",
+    "productSlug": "lakshmi-temple-necklace",
+    "productName": "Lakshmi Temple Necklace",
+    "rating": 5,
+    "date": "2026-11-12",
+    "verified": true,
+    "photo": "/images/prod-temple-necklace.jpg",
+    "quote": "We booked the video consultation for my Muhurtham trousseau and every gram, HUID code, and making charge matched the breakup table to the rupee. The antique nakshi finish feels truly heirloom-grade."
+  },
+  {
+    "id": "rev-2",
+    "customerName": "Meera Deshmukh",
+    "city": "Pune",
+    "productSlug": "kolhapuri-saaj-necklace",
+    "productName": "Kolhapuri Saaj Necklace",
+    "rating": 5,
+    "date": "2026-10-28",
+    "verified": true,
+    "photo": "/images/prod-kundan-choker.jpg",
+    "quote": "Finding an authentic 22K Kolhapuri Saaj with traditional Javmani beads and modern comfort online felt impossible until Swarnika. Their Try-at-Home stylist brought three pieces to our home with zero pressure."
+  },
+  {
+    "id": "rev-3",
+    "customerName": "Rhea Chatterjee",
+    "city": "Kolkata",
+    "productSlug": "bengali-shakha-pola-bangle",
+    "productName": "Bengali Shakha-Pola Bangle Set",
+    "rating": 5,
+    "date": "2026-11-24",
+    "verified": true,
+    "photo": "/images/prod-bangles-kadas.jpg",
+    "quote": "Bought the 22K gold-banded Shakha-Pola for my sister's wedding. The sizing guide helped us get the exact 2-4 fit, and the insured courier arrived a day early in a rich maroon presentation box."
+  },
+  {
+    "id": "rev-4",
+    "customerName": "Kavita Rathore",
+    "city": "Jaipur",
+    "productSlug": "oxidised-silver-payal",
+    "productName": "Ghungroo Oxidised Silver Payal",
+    "rating": 5,
+    "date": "2026-12-03",
+    "verified": true,
+    "photo": "/images/prod-silver-payal.jpg",
+    "quote": "The 925 silver ghungroo chime is subtle and melodic, and the clasp is sturdy enough for all-day festive dancing. I have already enrolled in Swarna Vriddhi for my next gold purchase."
+  }
+]

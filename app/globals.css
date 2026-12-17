@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-maroon: #6E1423;
+  --color-maroon-dark: #4A0D18;
+  --color-gold: #B08A3E;
+  --color-gold-hover: #9A7733;
+  --color-gold-light: #D9BC7A;
+  --color-cream: #FAF6F0;
+  --color-sand: #F3EBDD;
+  --color-ink: #2B1D16;
+  --color-muted: #6B5B4E;
+  --color-silver: #8E959C;
+  --color-silver-bg: #F2F3F4;
+  --color-emerald: #1F4D3A;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    font-size: 16px;
+  }
+
+  body {
+    font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-serif), Georgia, serif;
+    font-weight: 500;
+  }
+
+  h1 {
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    line-height: 1.1;
+  }
+
+  h2,
+  h3 {
+    font-weight: 500;
+  }
+
+  /* Accessible keyboard focus indicator */
+  *:focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 2px;
+  }
+}
+
+.luxury-card-shadow {
+  box-shadow: 0 12px 36px -14px rgba(110, 20, 35, 0.12);
+}
+
+input[type='range'].swarnika-range {
+  accent-color: #6E1423;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

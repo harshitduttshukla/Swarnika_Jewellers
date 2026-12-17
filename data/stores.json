@@ -1,0 +1,80 @@
+[
+  {
+    "id": "store-mumbai",
+    "name": "Swarnika Flagship — Bandra West",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "address": "14th Road, Linking Junction, Bandra West, Mumbai 400050",
+    "phone": "+91 22 4890 2100",
+    "whatsapp": "+91 98201 44550",
+    "timings": "10:30 AM – 8:30 PM (Open all 7 days)",
+    "features": ["Bridal Lounge", "Karigar Repair Studio", "BIS Karatmeter Check", "Valet Parking"],
+    "coordinates": { "lat": 19.0644, "lng": 72.8322 },
+    "image": "/images/showroom-interior.jpg"
+  },
+  {
+    "id": "store-delhi",
+    "name": "Swarnika Heritage — South Extension II",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "address": "M-28, Main Market, South Extension Part II, New Delhi 110049",
+    "phone": "+91 11 4120 7780",
+    "whatsapp": "+91 98110 77880",
+    "timings": "11:00 AM – 8:30 PM (Closed Tuesdays)",
+    "features": ["Kundan & Polki Vault", "Private Trousseau Suite", "BIS Karatmeter Check"],
+    "coordinates": { "lat": 28.5672, "lng": 77.2211 },
+    "image": "/images/showroom-interior.jpg"
+  },
+  {
+    "id": "store-bengaluru",
+    "name": "Swarnika Boutique — Indiranagar",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "address": "742, 100 Feet Road, HAL 2nd Stage, Indiranagar, Bengaluru 560038",
+    "phone": "+91 80 4912 3300",
+    "whatsapp": "+91 99001 33440",
+    "timings": "10:30 AM – 8:30 PM (Open all 7 days)",
+    "features": ["South Temple Gallery", "Try-at-Home Hub", "925 Silver Studio", "Valet Parking"],
+    "coordinates": { "lat": 12.9718, "lng": 77.6412 },
+    "image": "/images/showroom-interior.jpg"
+  },
+  {
+    "id": "store-jaipur",
+    "name": "Swarnika Atelier — MI Road",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "address": "Panch Batti Circle, Mirza Ismail Road, Jaipur 302001",
+    "phone": "+91 141 237 9920",
+    "whatsapp": "+91 98290 55110",
+    "timings": "10:30 AM – 8:00 PM (Open all 7 days)",
+    "features": ["Jadau & Meenakari Atelier", "Bridal Consultation", "Live Karigar Viewing"],
+    "coordinates": { "lat": 26.9154, "lng": 75.8058 },
+    "image": "/images/craft-karigar.jpg"
+  },
+  {
+    "id": "store-chennai",
+    "name": "Swarnika Mandapam — T. Nagar",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "address": "48, Usman Road, T. Nagar, Chennai 600017",
+    "phone": "+91 44 2815 6600",
+    "whatsapp": "+91 98401 66220",
+    "timings": "10:00 AM – 9:00 PM (Open all 7 days)",
+    "features": ["Temple & Oddiyanam Lounge", "24K Coin Counter", "BIS Karatmeter Check"],
+    "coordinates": { "lat": 13.0418, "lng": 80.2341 },
+    "image": "/images/showroom-interior.jpg"
+  },
+  {
+    "id": "store-kolkata",
+    "name": "Swarnika Gharana — Park Street",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "address": "89, Park Street, Mullick Bazar, Kolkata 700016",
+    "phone": "+91 33 2229 4410",
+    "whatsapp": "+91 98300 44110",
+    "timings": "10:30 AM – 8:00 PM (Closed Mondays)",
+    "features": ["Sabeki Bridal Room", "Shakha-Pola Custom Fitting", "999 Silver Pooja"],
+    "coordinates": { "lat": 22.5515, "lng": 88.3536 },
+    "image": "/images/showroom-interior.jpg"
+  }
+]

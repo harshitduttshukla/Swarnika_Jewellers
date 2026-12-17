@@ -1,0 +1,40 @@
+{
+  "gold24k": 7800,
+  "gold22k": 7150,
+  "gold18k": 5850,
+  "gold14k": 4550,
+  "silver": 95,
+  "silver999": 98,
+  "currency": "INR",
+  "unit": "gram",
+  "updatedAt": "2026-12-17T10:30:00+05:30",
+  "sourceNote": "Indicative Swarnika Bullion Desk rates (Mumbai reference). Live API integration ready.",
+  "cities": [
+    { "city": "Mumbai", "delta24k": 0, "deltaSilver": 0 },
+    { "city": "New Delhi", "delta24k": 15, "deltaSilver": 1 },
+    { "city": "Bengaluru", "delta24k": 10, "deltaSilver": 1 },
+    { "city": "Chennai", "delta24k": 35, "deltaSilver": 2 },
+    { "city": "Kolkata", "delta24k": 20, "deltaSilver": 1 },
+    { "city": "Jaipur", "delta24k": 15, "deltaSilver": 0 },
+    { "city": "Pune", "delta24k": 5, "deltaSilver": 0 },
+    { "city": "Ahmedabad", "delta24k": 10, "deltaSilver": 0 }
+  ],
+  "history30d": [
+    { "date": "Nov 18", "gold24k": 7540, "gold22k": 6912, "gold18k": 5655, "silver": 91 },
+    { "date": "Nov 20", "gold24k": 7565, "gold22k": 6935, "gold18k": 5674, "silver": 91 },
+    { "date": "Nov 22", "gold24k": 7590, "gold22k": 6958, "gold18k": 5693, "silver": 92 },
+    { "date": "Nov 24", "gold24k": 7550, "gold22k": 6921, "gold18k": 5663, "silver": 91 },
+    { "date": "Nov 26", "gold24k": 7610, "gold22k": 6976, "gold18k": 5708, "silver": 92 },
+    { "date": "Nov 28", "gold24k": 7640, "gold22k": 7003, "gold18k": 5730, "silver": 93 },
+    { "date": "Nov 30", "gold24k": 7620, "gold22k": 6985, "gold18k": 5715, "silver": 92 },
+    { "date": "Dec 02", "gold24k": 7660, "gold22k": 7022, "gold18k": 5745, "silver": 93 },
+    { "date": "Dec 04", "gold24k": 7690, "gold22k": 7049, "gold18k": 5768, "silver": 94 },
+    { "date": "Dec 06", "gold24k": 7675, "gold22k": 7035, "gold18k": 5756, "silver": 93 },
+    { "date": "Dec 08", "gold24k": 7710, "gold22k": 7068, "gold18k": 5783, "silver": 94 },
+    { "date": "Dec 10", "gold24k": 7735, "gold22k": 7090, "gold18k": 5801, "silver": 94 },
+    { "date": "Dec 12", "gold24k": 7755, "gold22k": 7109, "gold18k": 5816, "silver": 95 },
+    { "date": "Dec 14", "gold24k": 7770, "gold22k": 7123, "gold18k": 5828, "silver": 94 },
+    { "date": "Dec 16", "gold24k": 7785, "gold22k": 7136, "gold18k": 5839, "silver": 95 },
+    { "date": "Dec 17", "gold24k": 7800, "gold22k": 7150, "gold18k": 5850, "silver": 95 }
+  ]
+}
